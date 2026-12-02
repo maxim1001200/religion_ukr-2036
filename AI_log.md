@@ -82,7 +82,7 @@ Prompt 6: А яку ще перевірку я повинен зробити ?
 
 | AI output | What I did | Why |
 |---|---|---|
-| Explanation of the task and the 8 steps (prompts 1–3) | ✏️ e.g. used it as a plan, chose Ukraine myself | ✏️ |
+| Explanation of the task and the 8 steps (prompts 1–3) |  used it as a plan, chose Ukraine myself | ✏️ |
 | Found the free WVS Trend File (no GESIS login needed for Ukraine) | Downloaded it myself and attached it | ✏️ |
 | Choice of variables F050 / F025 / F028 and the "monthly+" cut-off | ✏️ checked in the WVS codebook / accepted / changed | ✏️ |
 | Code: `extract_ukraine.R`, `religion_2036.ipynb` (cohort tables, logistic model, back-cast, forecast) | ✏️ e.g. read the code, re-ran it, checked one table by hand | ✏️ |
