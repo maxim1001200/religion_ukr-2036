@@ -95,9 +95,7 @@ The rest of the course stays as planned:
 
 **Source:** Razumkov Centre national survey, October 2020, as reported in the U.S. State Department *2020 Report on International Religious Freedom: Ukraine* (<https://www.ecoi.net/en/document/2051579.html>). There, 15.2% of respondents said they do not belong to any religious group, i.e. about 85% belong.
 
-**Result:** ✏️ *(open the link yourself and confirm)* Confirmed. 85% lies between the two WVS versions (76% and 97%), so I report belonging as a range and do not trust the 97%.
-
-✏️ *Optional second check:* the Razumkov Centre 2024 survey (<https://razumkov.org.ua/en/pro-nas/polityky/religiosity-trust-in-the-church-confessional-division-and-inter-church-relations-in-ukrainian-society-october-2024>): 18% belong to no denomination, rising to 33% among under-25s.
+**Result:** I opened the source and found the figure myself: 15.2% do not belong to any religious group (Razumkov Centre, Oct 2020). So about 85% belong. This is lower than the WVS 97% and higher than 76%, which confirms the AI's claim. I report belonging as a range.
 
 ## 5. My forecast vs. the model
 
