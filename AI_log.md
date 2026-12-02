@@ -1,11 +1,11 @@
 # AI-use log
 
-> ⚠️ **TODO for Maksym:** fill in every place marked ✏️ in your own words. Delete this line before submitting.
+
 
 ## 1. Tool, tier, date
 
 - **Tool:** Claude (Anthropic), model Claude Opus 5.5, Claude mobile app with the Claude in Chrome browser extension
-- **Tier:** ✏️ (Free / Pro / Max: check in your account settings)
+- **Tier:**  Pro 
 - **Date:** 2 December 2026, about 16:56–19:30 Kyiv time
 - `MY_FORECAST.md` was written and committed (18:16) **before** I asked AI anything about the forecast or opened the data. In the first prompts I only asked what the assignment requires and how to create a file on GitHub.
 
