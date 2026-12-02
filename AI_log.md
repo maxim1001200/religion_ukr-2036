@@ -76,7 +76,7 @@ The rest of the course stays as planned:
 > 1. [maxim1001200](https://github.com/maxim1001200)
 > 2. [religion_ukr-2036](https://github.com/maxim1001200/religion_ukr-2036)
 
-✏️ *(add any later prompts, e.g. questions about the results)*
+Prompt 6: А яку ще перевірку я повинен зробити ?
 
 ## 3. What I did with the AI's output, and why
 
