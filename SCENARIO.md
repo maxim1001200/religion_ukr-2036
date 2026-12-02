@@ -11,7 +11,7 @@ About **eight in ten adults will believe in God** (model: 83%, range 65–92%).
 
 ![forecast](results/fig3_forecast_2036.png)
 
-## Why Ukraine does not look like Western Europe
+## Difference between Ukraine does and Western Europe
 
 In France, the Netherlands or Czechia, religion fades mainly through **generational replacement**. Each new generation is less religious than its parents. As older people die, the country slowly secularises.
 
