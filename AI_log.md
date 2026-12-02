@@ -105,4 +105,4 @@ Prompt 6: А яку ще перевірку я повинен зробити ?
 | Belonging | ~50% | 72–96% (38–100%) |
 | Practice | ~20% | 30% (17–48%) |
 
-✏️ *Your reflection, 2–4 sentences: where you were close, where you were too pessimistic or optimistic, and why (for example, you expected generational decline, but in Ukraine period effects dominated).*
+Overall, my forecast regarding religious practice was fairly close to the actual figures: I estimated that about 20% of the population would regularly attend religious services, while the survey showed 30%. In terms of faith and religious affiliation, however, I was too pessimistic-perhaps because I underestimated the impact of the war, social crises, and national identity on the persistence of religiosity among Ukrainians.
