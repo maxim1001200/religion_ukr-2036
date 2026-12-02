@@ -1,0 +1,16 @@
+year,share,n,dimension
+1996,76.5,2377.0,believe
+2011,87.8,1487.0,believe
+2020,84.1,1162.0,believe
+1996,66.1,2658.0,belong
+2006,72.9,953.0,belong
+2011,84.9,1487.0,belong
+2020,97.0,1017.0,belong
+1996,17.6,2728.0,practice
+2006,21.6,965.0,practice
+2011,24.4,1487.0,practice
+2020,34.8,1253.0,practice
+1996,62.5,2811.0,belong_lb
+2006,69.2,1000.0,belong_lb
+2011,84.9,1487.0,belong_lb
+2020,76.3,1289.0,belong_lb
